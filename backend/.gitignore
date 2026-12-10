@@ -31,3 +31,17 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Python virtual environment & cache
+venv/
+__pycache__/
+*.pyc
+
+# Spring Boot / Maven build output & uploaded images
+backend/target/
+backend/uploads/
+uploads/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
